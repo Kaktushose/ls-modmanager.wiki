@@ -1,6 +1,6 @@
 # Settings
 
-Go to `Settings`
+Go to `Menu -> Settings`
 
 Keyboard shortcut: `Ctrl+S`
 
