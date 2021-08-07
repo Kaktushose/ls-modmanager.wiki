@@ -1,11 +1,13 @@
-# Creating a Modpack 
+# Creating a Modpack
 
-Go to `Modpacks` -> `Create a Modpack` 
+Go to `Modpacks` -> `Create a Modpack`
+
+Keyboard shortcut: `Ctrl+N`
 
 ## Name
 
-There are no limitations for the name of a modpack. Duplicate names will be treated like this: For instance, if the name `foo` is already taken the LS-ModManager will automatically rename the new modpack to `foo (1)`. 
+There are no limitations for the name of a modpack. Duplicate names will be treated like this: For instance, if the name `foo` is already taken the LS-ModManager will automatically rename the new modpack to `foo (1)`.
 
 ## Files
 
-This will open another window where you can first select files via the windows prompt and then manage the selected files via the table view.  
+This will open another window where you can first select files via the windows prompt and then manage the selected files via the table view.
